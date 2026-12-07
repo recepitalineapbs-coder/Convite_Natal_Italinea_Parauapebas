@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seu presente chegou | Italínea Parauapebas</title>
+<meta property="og:title" content="Seu presente chegou | Italínea Parauapebas">
+<meta property="og:description" content="Um presente especial de Natal para você e sua família. Descubra sua surpresa!">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://recepitalineapbs-coder.github.io/Convite_Natal_Italinea_Parauapebas/Previa_Italinea.jpg">
+<meta property="og:url" content="https://recepitalineapbs-coder.github.io/Convite_Natal_Italinea_Parauapebas/">
+<meta name="theme-color" content="#14263e">
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#eee8dc;
+color:#14263e;
+font-family:Georgia,serif;
+text-align:center;
+min-height:100vh;
+}
+main{
+max-width:560px;
+margin:auto;
+padding:18px;
+}
+.card{
+position:relative;
+background:linear-gradient(135deg,#fffdf6,#f4eee1);
+border:1px solid #c8a66a;
+border-radius:15px;
+padding:32px 22px;
+box-shadow:0 12px 40px #0002;
+overflow:hidden;
+}
+.brand{
+font-family:Arial,sans-serif;
+font-weight:bold;
+font-size:42px;
+letter-spacing:-2px;
+}
+small{
+font-family:Arial,sans-serif;
+letter-spacing:3px;
+font-size:10px;
+}
+h1{
+font-size:44px;
+font-style:italic;
+font-weight:normal;
+margin:22px 0;
+}
+h2{
+font-size:32px;
+font-style:italic;
+font-weight:normal;
+}
+p{
+font-size:16px;
+line-height:1.65;
+}
+.goldtext{color:#a47b36}
+.envelope{
+position:relative;
+height:220px;
+margin:30px 0;
+background:#e6dcc8;
+border:1px solid #c8b89a;
+border-radius:4px;
+perspective:1000px;
+box-shadow:0 10px 20px #0002;
+}
+.envelope:before{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(140deg,#f8f3e6,#d9ccb2);
+clip-path:polygon(0 0,50% 60%,100% 0,100% 100%,0 100%);
+}
+.flap{
+position:absolute;
+inset:0;
+background:linear-gradient(150deg,#fffdf6,#d5c6a8);
+clip-path:polygon(0 0,100% 0,50% 75%);
+transform-origin:top;
+transition:transform 1s;
+}
+.seal{
+position:absolute;
+top:105px;
+left:50%;
+transform:translateX(-50%);
+width:85px;
+height:85px;
+border-radius:48%;
+border:5px double #f5d895;
+background:radial-gradient(circle at 30% 20%,#f3d58c,#a16b24);
+color:#fff3d4;
+font:italic 52px Georgia;
+cursor:pointer;
+animation:pulse 2s infinite;
+}
+@keyframes pulse{
+50%{box-shadow:0 0 28px #c9a45c}
+}
+.opening .flap{transform:rotateX(175deg)}
+.opening .seal{opacity:0;transition:opacity .5s}
+.btn{
+display:block;
+width:100%;
+padding:16px;
+margin:12px 0;
+border:1px solid #b89148;
+border-radius:30px;
+background:#14263e;
+color:white;
+font:15px Arial,sans-serif;
+text-decoration:none;
+cursor:pointer;
+}
+.gold{
+background:linear-gradient(120deg,#ad8039,#ebce8b);
+color:#14263e;
+font-weight:bold;
+}
+.details{
+border:1px solid #c8a66a;
+border-radius:12px;
+padding:20px 12px;
+margin:24px 0;
+}
+#invite{display:none}
+.reveal{animation:reveal 1.2s ease both}
+@keyframes reveal{
+from{opacity:0;transform:translateY(45px)}
+to{opacity:1;transform:translateY(0)}
+}
+.particle{
+position:fixed;
+top:-20px;
+background:#cba34e;
+pointer-events:none;
+z-index:20;
+animation:fall 4s linear forwards;
+}
+@keyframes fall{
+to{transform:translateY(110vh) rotate(540deg);opacity:0}
+}
+#countdown{
+font-family:Arial,sans-serif;
+font-size:14px;
+color:#96702e;
+}
+.tree{
+width:100px;
+height:140px;
+margin:20px auto;
+filter:drop-shadow(0 0 7px #c9a45c66);
+animation:shine 3s infinite;
+}
+@keyframes shine{
+50%{filter:drop-shadow(0 0 14px #c9a45c)}
+}
+.footer{
+font-size:11px;
+letter-spacing:2px;
+color:#94743e;
+margin-top:25px;
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{
+animation:none!important;
+transition:none!important;
+}
+}
+</style>
+</head>
+<body>
+<main>
+
+<section id="cover" class="card">
+
+<div class="brand">Italínea</div>
+<small>MÓVEIS PLANEJADOS</small>
+<p class="goldtext">GRUPO SOL | PARAUAPEBAS</p>
+
+<p>SEU PRESENTE CHEGOU</p>
+
+<h1>Feito para você</h1>
+
+<p>E PARA QUEM FAZ PARTE DA<br>SUA HISTÓRIA.</p>
+
+<div class="envelope" id="envelope">
+<div class="flap"></div>
+<button class="seal" onclick="openInvite()" aria-label="Abrir envelope">i</button>
+</div>
+
+<button class="btn gold" onclick="openInvite()">
+DESCUBRA SUA SURPRESA
+</button>
+
+<p style="font-size:12px">
+Toque no lacre para abrir seu presente.
+</p>
+
+</section>
+
+<section id="invite" class="card">
+
+<div class="brand">Italínea</div>
+<small>MÓVEIS PLANEJADOS</small>
+<p class="goldtext">GRUPO SOL | PARAUAPEBAS</p>
+
+<svg class="tree" viewBox="0 0 100 140">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#f4dfaa"/>
+<stop offset="50%" stop-color="#b78b40"/>
+<stop offset="100%" stop-color="#e8cb80"/>
+</linearGradient>
+</defs>
+<path d="M50 2 L54 12 L65 12 L56 19 L60 30 L50 23 L40 30 L44 19 L35 12 L46 12 Z" fill="url(#gold)"/>
+<path d="M50 28 L20 65 L38 65 L10 100 L35 100 L3 125 L97 125 L65 100 L90 100 L62 65 L80 65 Z" fill="url(#gold)"/>
+<rect x="44" y="125" width="12" height="12" fill="#b78b40"/>
+</svg>
+
+<p>Neste Natal, queremos celebrar nossa parceria com um momento único e cheio de significado.</p>
+
+<h1>Ensaio Fotográfico</h1>
+<small>N A T A L I N O</small>
+
+<p>Você e sua família são nossos convidados para viver essa experiência especial, em um cenário encantador.</p>
+
+<div class="details">
+<strong>15 DE DEZEMBRO DE 2026</strong>
+<p>Terça-feira<br>A partir das 16h</p>
+
+<strong>Showroom Italínea Parauapebas</strong>
+
+<p>Av. dos Ipês, Quadra 93 – Lote 19<br>
+Cidade Jardim, Parauapebas – PA<br>
+CEP 68515-000</p>
+
+<strong>Ensaio com horário agendado.</strong>
+</div>
+
+<p id="countdown"></p>
+
+<a class="btn gold" href="https://wa.me/5594991923821?text=Ol%C3%A1%21%20Recebi%20o%20convite%20de%20Natal%20da%20Ital%C3%ADnea%20Parauapebas%20e%20gostaria%20de%20agendar%20meu%20ensaio%20fotogr%C3%A1fico%20natalino.">
+Agendar meu ensaio
+</a>
+
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Av.+dos+Ip%C3%AAs+Quadra+93+Lote+19+Cidade+Jardim+Parauapebas+PA+68515-000">
+Como chegar
+</a>
+
+<button class="btn" onclick="addCalendar()">
+Adicionar à agenda
+</button>
+
+<button class="btn" onclick="shareInvite()">
+Compartilhar convite
+</button>
+
+<p>Um gesto de carinho da Italínea para quem transforma espaços e realiza sonhos.</p>
+
+<h2>Esperamos por você e sua família!</h2>
+
+<p>Obtenha mais informações com nossa equipe.</p>
+
+<button class="btn gold" onclick="closeInvite()">
+Reabrir envelope
+</button>
+
+<div class="footer">
+ITALÍNEA PARAUAPEBAS – GRUPO SOL
+</div>
+
+</section>
+</main>
+
+<script>
+const cover=document.getElementById('cover');
+const invite=document.getElementById('invite');
+const envelope=document.getElementById('envelope');
+const site='https://recepitalineapbs-coder.github.io/Convite_Natal_Italinea_Parauapebas/';
+let opening=false;
+
+function openInvite(){
+if(opening)return;
+opening=true;
+envelope.classList.add('opening');
+setTimeout(()=>{
+cover.style.display='none';
+invite.style.display='block';
+invite.classList.add('reveal');
+window.scrollTo(0,0);
+confetti();
+opening=false;
+},1000);
+}
+
+function closeInvite(){
+invite.style.display='none';
+invite.classList.remove('reveal');
+envelope.classList.remove('opening');
+cover.style.display='block';
+window.scrollTo(0,0);
+}
+
+function confetti(){
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+for(let i=0;i<45;i++){
+const p=document.createElement('span');
+p.className='particle';
+p.style.left=Math.random()*100+'vw';
+p.style.width='5px';
+p.style.height='8px';
+p.style.animationDelay=Math.random()+'s';
+document.body.appendChild(p);
+setTimeout(()=>p.remove(),5500);
+}
+}
+
+function shareInvite(){
+const message='Seu presente chegou! A Italínea Parauapebas preparou uma surpresa especial de Natal para você e sua família. Abra seu convite: '+site;
+window.location.href='https://wa.me/?text='+encodeURIComponent(message);
+}
+
+function addCalendar(){
+const url='https://calendar.google.com/calendar/render?action=TEMPLATE'
++'&text='+encodeURIComponent('Ensaio Fotográfico Natalino - Italínea Parauapebas')
++'&dates=20261215T190000Z%2F20261215T190000Z'
++'&location='+encodeURIComponent('Av. dos Ipês, Quadra 93, Lote 19, Cidade Jardim, Parauapebas - PA')
++'&details='+encodeURIComponent('Evento a partir das 16h. Confirme seu horário com a equipe Italínea.');
+window.location.href=url;
+}
+
+function countdown(){
+const event=new Date('2026-12-15T16:00:00-03:00');
+const diff=event-new Date();
+const el=document.getElementById('countdown');
+if(diff<=0){
+el.textContent='A data do nosso encontro chegou!';
+return;
+}
+const d=Math.floor(diff/86400000);
+const h=Math.floor(diff/3600000)%24;
+const m=Math.floor(diff/60000)%60;
+const s=Math.floor(diff/1000)%60;
+el.textContent='Faltam '+d+' dias, '+h+'h '+m+'min '+s+'s';
+}
+countdown();
+setInterval(countdown,1000);
+</script>
+</body>
+</html>
